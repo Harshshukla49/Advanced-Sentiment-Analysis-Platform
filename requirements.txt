@@ -1,0 +1,44 @@
+# Twitter Sentiment Analysis - Required Packages
+
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Data Collection
+snscrape>=0.7.0.20230622
+
+# Natural Language Processing
+nltk>=3.8.0
+spacy>=3.5.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+wordcloud>=1.9.0
+plotly>=5.14.0
+
+# Web Application
+streamlit>=1.28.0
+
+# API Development
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Export & Reporting
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Utilities
+python-dateutil>=2.8.0
+regex>=2023.0.0
+
+# Optional: For better performance
+joblib>=1.2.0
+
+# Optional: For Jupyter notebooks
+jupyter>=1.0.0
+ipykernel>=6.20.0
+
